@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering
+\caption{Summary of results per commodity scale (median over 320 instances; computation time is given as median / maximum)}
+\label{tab:summary}
+\begin{tabular}{r cccc c c ccc}
+\toprule
+ & \multicolumn{4}{c}{Median $L$} & Median & Violation & \multicolumn{3}{c}{Computation time (s)} \\
+\cmidrule(lr){2-5} \cmidrule(lr){8-10}
+$|D|$ & ILP & KSP-ILP & KSP-Iter. & SP & $r_{\mathrm{ILP}}$ (\%) & rate (KSP-Iter.) & ILP & KSP-ILP & KSP-Iter. \\
+\midrule
+30 & 0.694 & 0.695 & 0.791 & 1.533 & 11.4 & 10.9\% & 0.47 / 209.4 & 0.24 / 300.5 & 0.06 / 0.06 \\
+60 & 0.591 & 0.592 & 0.648 & 1.289 & 8.1 & 2.2\% & 1.97 / 300.7 & 0.35 / 301.6 & 0.19 / 0.29 \\
+90 & 0.554 & 0.547 & 0.583 & 1.157 & 4.8 & 0.0\% & 1.04 / 300.6 & 0.31 / 278.0 & 0.29 / 0.39 \\
+120 & 0.517 & 0.508 & 0.549 & 1.068 & 4.9 & 0.3\% & 1.02 / 300.4 & 0.32 / 300.2 & 0.26 / 0.49 \\
+150 & 0.514 & 0.511 & 0.558 & 1.037 & 5.7 & 0.0\% & 1.23 / 300.3 & 0.33 / 122.3 & 0.47 / 0.58 \\
+180 & 0.482 & 0.475 & 0.543 & 1.000 & 7.9 & 0.3\% & 0.87 / 300.2 & 0.37 / 33.1 & 0.57 / 0.67 \\
+\bottomrule
+\end{tabular}
+\end{table*}

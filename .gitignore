@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+logs/
+results/rl_test_results_*.csv
+results/rl_training_history_*.csv
