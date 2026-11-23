@@ -3,7 +3,10 @@
 KSP-Iterative によるユーザ・エッジ負荷分散（Urban Edge Load Balancing, UELB）のコード・インスタンス・結果。
 IEEE Access 論文（KSP-Iterative）の再現用リポジトリ。
 
-- ライセンス: **TBD**（未決定。決まるまで `LICENSE` は置いていない）
+- ライセンス: **コードは MIT**（`LICENSE`）、**データは CC BY 4.0**（`LICENSE-data`）
+  - MIT: `src/`、`scripts/`、`configs/`、`figures/make_figures.py`
+  - CC BY 4.0: `instances/`、`results/`（図・表 `figures/*.pdf|png|tex` も結果の一部として同じ扱い）
+  - TODO: `LICENSE` の著作権者は Shota Osada のみ。共著者を並べるかは未決
 - DOI: TBD（release 後に Zenodo で取得）
 
 ## 中身
@@ -45,37 +48,46 @@ Zenodo の release にも同じ内容が入る。
 
 ## 再現手順
 
+**同梱の `instances/` を正として評価する。** 論文の数値はこのインスタンスで出したもの。
+
+> 生成コード（`generate_data.py`）は乱数シードを固定していないため、再実行しても同一のインスタンスにはならない。
+> 生成し直したデータで評価しても、論文の数値とは（統計的に同等でも）一致しない。
+
 データ置き場を環境変数で指定する（`instances/<dataset_name>/test_data/` の形）。
 
 ```bash
 export GCN_UELB_DATA_ROOT=$PWD/instances
 ```
 
-1. **インスタンス生成（任意。同梱データを使うなら不要）** — 上記の通りシードが無いので別インスタンスになる
-   ```bash
-   python scripts/common/generate_data.py --config configs/nsfnet_c30_rho03.json --modes test --force --skip-exact
-   python scripts/common/compute_exact_solution.py --config configs/nsfnet_c30_rho03.json   # ILP (gap<=5%, 300 s)
-   python scripts/common/compute_ksp_ilp.py --config configs/nsfnet_c30_rho03.json --K 10   # KSP-ILP
-   ```
-2. **評価（KSP-Iterative, T = 20）**
+1. **評価（KSP-Iterative, T = 20）**
    ```bash
    python scripts/rl_ksp/train_rl_ksp_fast.py --config configs/nsfnet_c30_rho03.json --action-mode greedy_index0
    ```
    結果は `results/rl_test_results_<時刻>.csv`。`results/fast/fast_c30.csv` と同じ形式。
-3. **T 無制限（局所最適で打ち切り）**
+   ILP と KSP-ILP の解は `instances/` の `exact_solution.csv`・`ksp_ilp_K10_solution.csv` に入っているので、解き直す必要はない。
+2. **T 無制限（局所最適で打ち切り）**
    ```bash
    python scripts/rl_ksp/eval_step_stop.py --config configs/nsfnet_c30_rho03.json \
        --max-step 20 --safety-max-step 500 --out-dir logs/stepstop
    ```
    `perT_*.csv` が出る（同梱の `results/perT/` と同じ形式）。
-4. **図・表**
+3. **図・表**
    ```bash
    python figures/make_figures.py   # results/fast/fast_c*.csv → figures/*.pdf, *.png, table_summary.tex
    ```
 
-動作確認: 同梱インスタンスの C30 先頭 5 件を手順 2 で評価し、`results/fast/fast_c30.csv` の先頭 5 件と
-`max_load`・`sp_mlu`・`ksp_ilp_mlu`・`exact_mlu` が一致することを確認済み
-（計算時間は実行環境で変わる）。
+動作確認: 同梱インスタンスの C30 先頭 5 件を手順 1 で評価し、`results/fast/fast_c30.csv` の先頭 5 件と
+`max_load`・`sp_mlu`・`ksp_ilp_mlu`・`exact_mlu` が一致することを確認済み（計算時間は実行環境で変わる）。
+
+### 参考: インスタンスの再生成（論文の数値は再現されない）
+
+別のインスタンスで試したい場合のみ。
+
+```bash
+python scripts/common/generate_data.py --config configs/nsfnet_c30_rho03.json --modes test --force --skip-exact
+python scripts/common/compute_exact_solution.py --config configs/nsfnet_c30_rho03.json   # ILP (gap<=5%, 300 s)
+python scripts/common/compute_ksp_ilp.py --config configs/nsfnet_c30_rho03.json --K 10   # KSP-ILP
+```
 
 ## 注意
 

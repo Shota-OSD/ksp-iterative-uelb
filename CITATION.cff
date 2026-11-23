@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "KSP-Iterative for Urban Edge Load Balancing: code, instances, and results"
+type: software
+authors:
+  - family-names: Osada
+    given-names: Shota
+    orcid: "https://orcid.org/0009-0007-2545-6150"
+    affiliation: "Graduate School of Science and Engineering, Soka University"
+  - family-names: Takahashi
+    given-names: Himeno
+    # TODO: ORCID 未確認（本人に確認待ち）
+  - family-names: Shinomiya
+    given-names: Norihiko
+    orcid: "https://orcid.org/0009-0006-7166-8149"
+    affiliation: "Graduate School of Science and Engineering, Soka University"
+license: MIT
+# TODO: release 後に doi / version / date-released / repository-code を入れる
+# TODO: 論文の掲載後に preferred-citation を追加する

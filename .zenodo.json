@@ -1,0 +1,12 @@
+{
+  "title": "KSP-Iterative for Urban Edge Load Balancing: code, instances, and results",
+  "description": "Code, 1,920 NSFNET instances (6 scales x 320), and result files accompanying the IEEE Access paper on KSP-Iterative. Code is MIT; instances and results are CC BY 4.0 (see LICENSE and LICENSE-data).",
+  "upload_type": "software",
+  "creators": [
+    {"name": "Osada, Shota", "orcid": "0009-0007-2545-6150", "affiliation": "Soka University"},
+    {"name": "Takahashi, Himeno", "affiliation": "Soka University"},
+    {"name": "Shinomiya, Norihiko", "orcid": "0009-0006-7166-8149", "affiliation": "Soka University"}
+  ],
+  "license": "MIT",
+  "keywords": ["load balancing", "k-shortest paths", "traffic engineering", "edge networks"]
+}
