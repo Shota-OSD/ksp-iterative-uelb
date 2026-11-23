@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Portions derived from RL-KSPs by Himeno Takahashi (2023-2025). Used with permission.
+# (TODO: permission pending; see README "Provenance")
+# Environment logic (candidate swap, observation, reward) is derived from RL-KSPs deepRLmain.py.
 """
 Reinforcement Learning Environment for Graph Convolutional Network UELB
 Refactored from deepRLmain.py to integrate with existing codebase

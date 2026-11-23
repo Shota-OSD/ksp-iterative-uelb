@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Portions derived from RL-KSPs by Himeno Takahashi (2023-2025). Used with permission.
+# (TODO: permission pending; see README "Provenance")
+# Training/evaluation flow follows RL-KSPs deepRLmain.py (reimplemented in PyTorch).
 """
 Reinforcement Learning Trainer for Graph Convolutional Network UELB
 """

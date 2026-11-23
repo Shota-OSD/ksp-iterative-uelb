@@ -6,7 +6,7 @@ IEEE Access 論文（KSP-Iterative）の再現用リポジトリ。
 - ライセンス: **コードは MIT**（`LICENSE`）、**データは CC BY 4.0**（`LICENSE-data`）
   - MIT: `src/`、`scripts/`、`configs/`、`figures/make_figures.py`
   - CC BY 4.0: `instances/`、`results/`（図・表 `figures/*.pdf|png|tex` も結果の一部として同じ扱い）
-  - TODO: `LICENSE` の著作権者は Shota Osada のみ。共著者を並べるかは未決
+  - TODO: `LICENSE` の著作権者は Shota Osada, Himeno Takahashi。Norihiko Shinomiya を並べるかは未決
 - DOI: TBD（release 後に Zenodo で取得）
 
 ## 中身
@@ -88,6 +88,24 @@ python scripts/common/generate_data.py --config configs/nsfnet_c30_rho03.json --
 python scripts/common/compute_exact_solution.py --config configs/nsfnet_c30_rho03.json   # ILP (gap<=5%, 300 s)
 python scripts/common/compute_ksp_ilp.py --config configs/nsfnet_c30_rho03.json --K 10   # KSP-ILP
 ```
+
+## 出典（Provenance）
+
+KSP-Iterative の環境・ILP baseline・グラフ生成の一部は、Himeno Takahashi 氏の RL-KSPs（2023-2025）に由来する。
+該当ファイルの冒頭に出典コメントを入れてある。
+
+| ファイル | 由来 | 確度 |
+|---|---|---|
+| `src/common/graph/flow.py` | RL-KSPs `flow.py`（コメントのみ変更） | 確認済み |
+| `src/common/graph/graph_making.py` | RL-KSPs `graph_making.py`（約 55 行が一致、L72-91 は連続一致） | 確認済み |
+| `src/rl_ksp/environment/rl_environment.py` | RL-KSPs `deepRLmain.py` の環境クラスを再構成 | 確認済み（docstring にも明記） |
+| `src/common/solvers/exact_ilp.py` | arc-based MILP（変数 `x{l}_{m}`、目的 `L`）が `deepexactsolution.py` と同じ | 確認済み |
+| `src/rl_ksp/train/rl_trainer.py` | 学習・評価の流れが `deepRLmain.py` に準拠（PyTorch で再実装） | 要確認 |
+
+上記以外（`dqn_model.py`・`k_shortest_path.py` 含む）で逐語的な一致は見つかっていない。
+
+> **TODO（公開前）:** 出典コメントの "Used with permission" は、Himeno Takahashi 氏の了承を得てから確定する。
+> 了承が得られなければコメントと LICENSE の表記を見直す。
 
 ## 注意
 

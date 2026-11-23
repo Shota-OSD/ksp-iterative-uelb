@@ -1,3 +1,5 @@
+# Portions derived from RL-KSPs by Himeno Takahashi (2023-2025). Used with permission.
+# (TODO: permission pending; see README "Provenance")
 # coding: utf-8
 import networkx as nx
 import matplotlib.pyplot as plt

@@ -1,3 +1,6 @@
+# Portions derived from RL-KSPs by Himeno Takahashi (2023-2025). Used with permission.
+# (TODO: permission pending; see README "Provenance")
+# The arc-based MILP formulation (variables x{l}_{m}, objective L) is derived from RL-KSPs deepexactsolution.py.
 """Exact ILP solver for UELB.
 
 変数 x_{l,e} (フロー×エッジ) + フロー保存則制約で厳密解を求める。
