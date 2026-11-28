@@ -7,7 +7,7 @@ IEEE Access 論文（KSP-Iterative）の再現用リポジトリ。
   - MIT: `src/`、`scripts/`、`configs/`、`figures/make_figures.py`
   - CC BY 4.0: `instances/`、`results/`（図・表 `figures/*.pdf|png|tex` も結果の一部として同じ扱い）
   - TODO: `LICENSE` の著作権者は Shota Osada, Himeno Takahashi。Norihiko Shinomiya を並べるかは未決
-- DOI: TBD（release 後に Zenodo で取得）
+- DOI: [10.5281/zenodo.24614909](https://doi.org/10.5281/zenodo.24614909)（全版を指す Concept DOI。v1.0.0 は 10.5281/zenodo.24614915）
 
 ## 中身
 
@@ -104,8 +104,7 @@ KSP-Iterative の環境・ILP baseline・グラフ生成の一部は、Himeno Ta
 
 上記以外（`dqn_model.py`・`k_shortest_path.py` 含む）で逐語的な一致は見つかっていない。
 
-> **TODO（公開前）:** 出典コメントの "Used with permission" は、Himeno Takahashi 氏の了承を得てから確定する。
-> 了承が得られなければコメントと LICENSE の表記を見直す。
+> 出典コメントの "Used with permission" は、Himeno Takahashi 氏の了承を得ている（2026-11-28）。
 
 ## 注意
 
