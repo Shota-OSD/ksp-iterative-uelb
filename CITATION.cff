@@ -16,7 +16,7 @@ authors:
     affiliation: "Graduate School of Science and Engineering, Soka University"
 license: MIT
 doi: 10.5281/zenodo.24614909
-version: v1.0.0
+version: v1.0.1
 date-released: 2026-11-28
 repository-code: "https://github.com/Shota-OSD/ksp-iterative-uelb"
 # TODO: 論文の掲載後に preferred-citation を追加する
