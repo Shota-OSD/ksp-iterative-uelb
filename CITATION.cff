@@ -15,5 +15,8 @@ authors:
     orcid: "https://orcid.org/0009-0006-7166-8149"
     affiliation: "Graduate School of Science and Engineering, Soka University"
 license: MIT
-# TODO: release 後に doi / version / date-released / repository-code を入れる
+doi: 10.5281/zenodo.24614909
+version: v1.0.0
+date-released: 2026-11-28
+repository-code: "https://github.com/Shota-OSD/ksp-iterative-uelb"
 # TODO: 論文の掲載後に preferred-citation を追加する
