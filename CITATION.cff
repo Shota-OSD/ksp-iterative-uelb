@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software or data, please cite it as below."
-title: "KSP-Iterative for Urban Edge Load Balancing: code, instances, and results"
+title: "KSP-Iterative for Unsplittable flow Edge Load factor Balancing: code, instances, and results"
 type: software
 authors:
   - family-names: Osada

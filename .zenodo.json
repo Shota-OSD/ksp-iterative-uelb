@@ -1,5 +1,5 @@
 {
-  "title": "KSP-Iterative for Urban Edge Load Balancing: code, instances, and results",
+  "title": "KSP-Iterative for Unsplittable flow Edge Load factor Balancing: code, instances, and results",
   "description": "Code, 1,920 NSFNET instances (6 scales x 320), and result files accompanying the IEEE Access paper on KSP-Iterative. Code is MIT; instances and results are CC BY 4.0 (see LICENSE and LICENSE-data).",
   "upload_type": "software",
   "creators": [

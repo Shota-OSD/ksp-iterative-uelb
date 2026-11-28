@@ -1,6 +1,6 @@
 # ksp-iterative-uelb
 
-KSP-Iterative によるユーザ・エッジ負荷分散（Urban Edge Load Balancing, UELB）のコード・インスタンス・結果。
+KSP-Iterative による（Unsplittable flow Edge Load factor Balancing, UELB）のコード・インスタンス・結果。
 IEEE Access 論文（KSP-Iterative）の再現用リポジトリ。
 
 - ライセンス: **コードは MIT**（`LICENSE`）、**データは CC BY 4.0**（`LICENSE-data`）
@@ -30,7 +30,7 @@ IEEE Access 論文（KSP-Iterative）の再現用リポジトリ。
 ## 環境
 
 - Python 3.9、NetworkX 2.7.1、PuLP 2.7.0（CBC 2.10.3、単一スレッド）、PyTorch 2.5.1（推論に NN は使わないが import する）
-- 実験機: AMD Ryzen Threadripper 3960X、256 GB、Ubuntu（実験時の版は要確認。現在は 24.04）
+- 実験機: AMD Ryzen Threadripper 3960X、256 GB、Ubuntu Linux
 - `pip install -r requirements.txt`（conda でも可）
 
 ## インスタンス
