@@ -6,7 +6,7 @@ IEEE Access 論文（KSP-Iterative）の再現用リポジトリ。
 - ライセンス: **コードは MIT**（`LICENSE`）、**データは CC BY 4.0**（`LICENSE-data`）
   - MIT: `src/`、`scripts/`、`configs/`、`figures/make_figures.py`
   - CC BY 4.0: `instances/`、`results/`（図・表 `figures/*.pdf|png|tex` も結果の一部として同じ扱い）
-  - TODO: `LICENSE` の著作権者は Shota Osada, Himeno Takahashi。Norihiko Shinomiya を並べるかは未決
+  - `LICENSE` の著作権者は Shota Osada, Himeno Takahashi。Norihiko Shinomiya は並べない（コードの執筆者ではないため。2026-11-28 決定）
 - DOI: [10.5281/zenodo.24614909](https://doi.org/10.5281/zenodo.24614909)（全版を指す Concept DOI。v1.0.0 は 10.5281/zenodo.24614915）
 
 ## 中身
