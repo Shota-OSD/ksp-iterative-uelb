@@ -1,6 +1,6 @@
 # ksp-iterative-uelb
 
-KSP-Iterative による（Unsplittable flow Edge Load factor Balancing, UELB）のコード・インスタンス・結果。
+KSP-Iterative による Unsplittable flow Edge Load factor Balancing (UELB) 問題のコード・インスタンス・結果。
 IEEE Access 論文（KSP-Iterative）の再現用リポジトリ。
 
 - ライセンス: **コードは MIT**（`LICENSE`）、**データは CC BY 4.0**（`LICENSE-data`）
